@@ -110,7 +110,7 @@ API Endpoints:
 - [ ] Mobile app development
 - [ ] Weather API integration for dynamic recommendations
 
-## 👨‍💻 Project Maintainer
+## 👨‍💻 Author
 
 Sara Mishra
 
