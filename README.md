@@ -118,8 +118,3 @@ Sara Mishra
 
 This project is for educational purposes.
 
-## Original Project Credits
-
-Adapted from [avid-developer/DSProj](https://github.com/avid-developer/DSProj).
-The original application credits Dhruv Kaushik Thacker as its developer.
-This copy is maintained by Sara Mishra.
